@@ -1,0 +1,11 @@
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+*.log
+.vs/
+.vscode/
+appsettings.Development.json
+Dockerfile
+.dockerignore
